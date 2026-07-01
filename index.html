@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الصناديق الفاخرة | شوكولاته فاخرة وصناديق هدايا — الرياض</title>
+<meta name="description" content="الصناديق الفاخرة — شوكولاته فاخرة وصناديق هدايا مصنوعة بعناية في الرياض. أبراج شوكولا، صواني مناسبات، وتوزيعات راقية. اطلب صندوقك عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#faf6ef;
+  --champagne:#f3e7d3;
+  --champagne-deep:#e7d3b3;
+  --blush:#f6e5e2;
+  --gold:#b8935a;
+  --gold-deep:#9a763f;
+  --gold-soft:#cbab7a;
+  --ink:#3a3128;
+  --ink-soft:#6d6152;
+  --line:#e6dccb;
+  --white:#ffffff;
+  --shadow:0 24px 60px -30px rgba(120,92,48,.4);
+  --shadow-soft:0 14px 40px -24px rgba(120,92,48,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Tajawal',system-ui,sans-serif;
+  background:var(--ivory);
+  color:var(--ink);
+  line-height:1.75;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{line-height:1.3;font-weight:800;letter-spacing:-.01em}
+.lat{font-family:'Cormorant Garamond',serif;letter-spacing:.06em}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ===== Preloader ===== */
+#pre{position:fixed;inset:0;z-index:9999;background:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .6s}
+#pre.hide{opacity:0}
+.pre-mark{font-family:'Cormorant Garamond',serif;font-size:2rem;letter-spacing:.35em;color:var(--gold-deep);padding-right:.35em}
+.pre-bar{width:120px;height:2px;background:var(--line);overflow:hidden;border-radius:2px}
+.pre-bar i{display:block;height:100%;width:40%;background:var(--gold);animation:load 1.1s infinite ease-in-out}
+@keyframes load{0%{transform:translateX(160%)}100%{transform:translateX(-260%)}}
+
+/* ===== Header ===== */
+header{position:fixed;top:0;right:0;left:0;z-index:900;transition:.35s}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;max-width:1200px;margin:0 auto}
+header.scrolled{background:rgba(250,246,239,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+header.scrolled .bar{padding:14px 24px}
+.brand{display:flex;flex-direction:column;line-height:1.05}
+.brand b{font-size:1.15rem;font-weight:800;color:var(--ink)}
+.brand span{font-family:'Cormorant Garamond',serif;font-size:.72rem;letter-spacing:.32em;color:var(--gold-deep);padding-right:.32em}
+nav.links{display:flex;gap:34px;align-items:center}
+nav.links a{font-size:.95rem;font-weight:500;color:var(--ink-soft);position:relative;transition:.25s}
+nav.links a::after{content:"";position:absolute;bottom:-6px;right:0;width:0;height:1.5px;background:var(--gold);transition:.3s}
+nav.links a:hover{color:var(--ink)}
+nav.links a:hover::after{width:100%}
+.nav-cta{background:var(--ink);color:var(--ivory);padding:10px 22px;border-radius:100px;font-weight:700;font-size:.9rem;transition:.3s}
+.nav-cta:hover{background:var(--gold-deep);transform:translateY(-2px)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px;z-index:950}
+.burger span{width:26px;height:2px;background:var(--ink);transition:.3s;border-radius:2px}
+.burger.on span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.on span:nth-child(2){opacity:0}
+.burger.on span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== Mobile menu ===== */
+.menu{position:fixed;top:0;bottom:0;right:0;left:auto;width:74%;max-width:320px;transform:translateX(106%);transition:.3s;background:var(--ivory);z-index:940;box-shadow:-20px 0 60px -30px rgba(0,0,0,.4);padding:96px 34px 40px;display:flex;flex-direction:column;gap:6px}
+.menu.open{transform:translateX(0)}
+.menu a{font-size:1.1rem;font-weight:500;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.menu a.mcta{margin-top:20px;border:none;background:var(--gold-deep);color:#fff;text-align:center;border-radius:100px;padding:14px}
+.scrim{position:fixed;inset:0;background:rgba(40,32,20,.4);opacity:0;visibility:hidden;transition:.3s;z-index:930}
+.scrim.on{opacity:1;visibility:visible}
+
+/* ===== Hero ===== */
+.hero{padding:150px 0 90px;text-align:center;position:relative}
+.hero .ey{display:inline-flex;align-items:center;gap:10px;font-size:.8rem;font-weight:700;letter-spacing:.28em;color:var(--gold-deep);text-transform:uppercase;margin-bottom:26px}
+.hero .ey::before,.hero .ey::after{content:"";width:34px;height:1px;background:var(--gold-soft)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);margin-bottom:8px}
+.hero h1 .lat{display:block;font-size:.5em;font-weight:600;color:var(--gold-deep);margin-top:14px;letter-spacing:.22em}
+.hero p{max-width:600px;margin:26px auto 40px;font-size:1.1rem;color:var(--ink-soft)}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{padding:15px 34px;border-radius:100px;font-weight:700;font-size:1rem;transition:.3s;display:inline-flex;align-items:center;gap:9px;cursor:pointer;border:none}
+.btn-p{background:var(--ink);color:var(--ivory)}
+.btn-p:hover{background:var(--gold-deep);transform:translateY(-3px);box-shadow:var(--shadow-soft)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-o:hover{border-color:var(--gold);color:var(--gold-deep)}
+.hero-figure{margin-top:64px;position:relative;max-width:920px;margin-left:auto;margin-right:auto}
+.hero-figure .frame{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:16/11}
+.hero-figure img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1%, -1%)}}
+.hero-badge{position:absolute;bottom:-24px;right:34px;background:var(--white);border-radius:16px;padding:16px 24px;box-shadow:var(--shadow-soft);display:flex;align-items:center;gap:14px}
+.hero-badge .stars{color:var(--gold);font-size:1.05rem;letter-spacing:1px}
+.hero-badge b{font-size:1.5rem;display:block;line-height:1}
+.hero-badge small{color:var(--ink-soft);font-size:.78rem}
+.hero-badge .v{width:1px;height:34px;background:var(--line)}
+
+/* ===== Strip ===== */
+.strip{background:var(--champagne);border-block:1px solid var(--champagne-deep);margin-top:60px}
+.strip .wrap{display:flex;justify-content:space-around;gap:20px;padding:30px 24px;flex-wrap:wrap;text-align:center}
+.strip div b{display:block;font-size:1.05rem;color:var(--ink)}
+.strip div span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ===== Section base ===== */
+section{padding:96px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 56px}
+.sec-head .kick{font-size:.78rem;font-weight:700;letter-spacing:.26em;color:var(--gold-deep);text-transform:uppercase;margin-bottom:14px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+.sec-head p{margin-top:16px;color:var(--ink-soft);font-size:1.05rem}
+
+/* ===== Collections grid ===== */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:var(--white);border-radius:20px;overflow:hidden;box-shadow:var(--shadow-soft);transition:.4s;border:1px solid var(--line)}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.card .ph{aspect-ratio:4/5;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:.7s}
+.card:hover .ph img{transform:scale(1.08)}
+.card .tx{padding:22px 22px 26px}
+.card .tx h3{font-size:1.2rem;margin-bottom:8px}
+.card .tx p{font-size:.9rem;color:var(--ink-soft);margin-bottom:14px}
+.card .tx a{font-size:.85rem;font-weight:700;color:var(--gold-deep);display:inline-flex;align-items:center;gap:6px;transition:.25s}
+.card .tx a:hover{gap:11px}
+
+/* ===== Signature (editorial split) ===== */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.split .im{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5}
+.split .im img{width:100%;height:100%;object-fit:cover;transition:.8s}
+.split:hover .im img{transform:scale(1.06)}
+.split .kick{font-size:.78rem;font-weight:700;letter-spacing:.26em;color:var(--gold-deep);text-transform:uppercase;margin-bottom:16px}
+.split h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:20px}
+.split p{color:var(--ink-soft);margin-bottom:16px}
+.feat-list{list-style:none;margin:24px 0 30px;display:flex;flex-direction:column;gap:12px}
+.feat-list li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+.feat-list li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--champagne);border:1.5px solid var(--gold-soft);position:relative;margin-top:3px}
+.feat-list li b{color:var(--ink)}
+
+/* ===== Occasions ===== */
+.occ-wrap{background:linear-gradient(180deg,var(--blush),var(--ivory));border-radius:30px;padding:70px 40px;margin:0 24px}
+.occ-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.occ{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/4;box-shadow:var(--shadow-soft)}
+.occ img{width:100%;height:100%;object-fit:cover;transition:.7s}
+.occ:hover img{transform:scale(1.07)}
+.occ .cap{position:absolute;inset:0;background:linear-gradient(to top,rgba(40,30,18,.72),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:24px;color:#fff}
+.occ .cap h3{font-size:1.35rem;color:#fff}
+.occ .cap p{font-size:.85rem;opacity:.9}
+
+/* ===== About band ===== */
+.about{background:var(--ink);color:var(--ivory);border-radius:30px;margin:0 24px;overflow:hidden}
+.about-in{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.about .im{overflow:hidden;min-height:420px}
+.about .im img{width:100%;height:100%;object-fit:cover}
+.about .tx{padding:70px 56px}
+.about .kick{font-size:.78rem;font-weight:700;letter-spacing:.26em;color:var(--gold-soft);text-transform:uppercase;margin-bottom:16px}
+.about .tx h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:20px;color:#fff}
+.about .tx p{color:#d8cdba;margin-bottom:16px;font-size:1.02rem}
+.about .lat{color:var(--gold-soft)}
+
+/* ===== Order form ===== */
+.order{background:var(--champagne)}
+.order-box{background:var(--white);border-radius:26px;box-shadow:var(--shadow);max-width:920px;margin:0 auto;overflow:hidden;display:grid;grid-template-columns:.85fr 1.15fr}
+.order-side{background:var(--ink);color:var(--ivory);padding:48px 40px;display:flex;flex-direction:column;justify-content:center}
+.order-side .lat{color:var(--gold-soft);letter-spacing:.24em;font-size:.85rem}
+.order-side h2{font-size:1.9rem;margin:10px 0 16px;color:#fff}
+.order-side p{color:#d8cdba;font-size:.95rem;margin-bottom:24px}
+.order-side .oc{display:flex;align-items:center;gap:12px;font-size:.95rem;margin-bottom:12px;color:#efe6d6}
+.order-side .oc i{width:36px;height:36px;border-radius:50%;background:rgba(203,171,122,.18);display:grid;place-items:center;color:var(--gold-soft);font-style:normal;flex:none}
+form{padding:44px 40px}
+.fld{margin-bottom:18px}
+.fld label{display:block;font-size:.85rem;font-weight:700;margin-bottom:7px;color:var(--ink)}
+.fld input,.fld select,.fld textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:.95rem;color:var(--ink);background:var(--ivory);transition:.25s}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+.fld textarea{resize:vertical;min-height:80px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn-p{width:100%;justify-content:center;margin-top:8px;background:#25D366;color:#fff}
+form .btn-p:hover{background:#1eb457}
+
+/* ===== Footer ===== */
+footer{background:var(--ink);color:#c9beac;padding:64px 0 30px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.foot .brand b{color:#fff;font-size:1.3rem}
+.foot .brand .lat{color:var(--gold-soft);font-size:.75rem;letter-spacing:.3em}
+.foot p{font-size:.92rem;margin-top:14px;max-width:320px}
+.foot h4{color:#fff;font-size:.95rem;margin-bottom:16px;letter-spacing:.05em}
+.foot a{display:block;font-size:.92rem;margin-bottom:10px;color:#c9beac;transition:.2s}
+.foot a:hover{color:var(--gold-soft)}
+.foot-bot{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;text-align:center;font-size:.82rem;color:#9a8f7d}
+
+/* ===== WhatsApp float ===== */
+.wa{position:fixed;bottom:24px;left:24px;z-index:800;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -6px rgba(37,211,102,.6);transition:.3s}
+.wa:hover{transform:scale(1.08)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:pulse 2.2s infinite;z-index:-1}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+.wa svg{width:32px;height:32px;fill:#fff}
+
+/* ===== Reveal ===== */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}
+
+/* ===== Responsive ===== */
+@media(max-width:1000px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .occ-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:860px){
+  nav.links{display:none}
+  .burger{display:flex}
+  .split{grid-template-columns:1fr;gap:34px}
+  .split .im{aspect-ratio:16/12}
+  .about-in{grid-template-columns:1fr}
+  .about .im{min-height:300px}
+  .about .tx{padding:48px 34px}
+  .order-box{grid-template-columns:1fr}
+  .order-side{padding:40px 32px}
+}
+@media(max-width:640px){
+  section{padding:64px 0}
+  .grid{grid-template-columns:1fr 1fr;gap:14px}
+  .occ-grid{grid-template-columns:1fr;gap:16px}
+  .occ-wrap{padding:44px 20px;margin:0 16px}
+  .about,.occ-wrap{margin:0 16px}
+  .hero{padding:120px 0 60px}
+  .hero-badge{right:16px;padding:12px 16px}
+  .two{grid-template-columns:1fr}
+  form,.order-side{padding:32px 24px}
+  .foot{grid-template-columns:1fr;gap:28px}
+  .wrap{padding:0 18px}
+}
+</style>
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="pre"><div class="pre-mark lat">LUXURY BOXES</div><div class="pre-bar"><i></i></div></div>
+
+<!-- Header -->
+<header id="hd">
+  <div class="bar">
+    <a href="#top" class="brand"><b>الصناديق الفاخرة</b><span class="lat">LUXURY BOXES</span></a>
+    <nav class="links">
+      <a href="#collections">المجموعات</a>
+      <a href="#signature">توقيعنا</a>
+      <a href="#occasions">المناسبات</a>
+      <a href="#story">قصتنا</a>
+      <a href="#order" class="nav-cta">اطلب صندوقك</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="scrim" id="scrim"></div>
+<nav class="menu" id="menu">
+  <a href="#collections">المجموعات</a>
+  <a href="#signature">توقيعنا</a>
+  <a href="#occasions">المناسبات</a>
+  <a href="#story">قصتنا</a>
+  <a href="#order" class="mcta">اطلب صندوقك</a>
+</nav>
+
+<main id="top">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap">
+    <span class="ey rv">شوكولاته فاخرة · الرياض</span>
+    <h1 class="rv d1">لحظةٌ تُهدى<br>في صندوقٍ فاخر<span class="lat">LUXURY BOXES CHOCOLATE</span></h1>
+    <p class="rv d2">شوكولاته مصنوعة بعناية، وصواني وأبراج تُصمَّم لتليق بأثمن مناسباتك. نُحوّل الهدية إلى أثرٍ لا يُنسى.</p>
+    <div class="hero-btns rv d3">
+      <a href="#order" class="btn btn-p">اطلب صندوقك</a>
+      <a href="#collections" class="btn btn-o">استعرض المجموعات</a>
+    </div>
+    <div class="hero-figure rv d2">
+      <div class="frame"><img src="assets/img/p07.jpg" alt="صينية شوكولاته فاخرة في طبق صدفي لؤلؤي من الصناديق الفاخرة"></div>
+      <div class="hero-badge">
+        <div><span class="stars">★★★★★</span><b>٤٫٩</b></div>
+        <div class="v"></div>
+        <div><small>تقييم على<br>خرائط جوجل</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Strip -->
+<div class="strip rv">
+  <div class="wrap">
+    <div><b>صناعة يدوية</b><span>بعناية في كل قطعة</span></div>
+    <div><b>تصميم للمناسبة</b><span>يليق بلحظتك المميزة</span></div>
+    <div><b>توصيل داخل الرياض</b><span>بحفظٍ وعناية</span></div>
+    <div><b>تغليف فاخر</b><span>هدية جاهزة للإهداء</span></div>
+  </div>
+</div>
+
+<!-- Collections -->
+<section id="collections">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="kick">مجموعاتنا</div>
+      <h2>اختر ما يليق بمناسبتك</h2>
+      <p>من الصندوق الفاخر إلى برج الشوكولا، كل تصميمٍ يُعدّ خصيصًا ليكون هديةً استثنائية.</p>
+    </div>
+    <div class="grid">
+      <div class="card rv d1">
+        <div class="ph"><img src="assets/img/p03.jpg" alt="صندوق شوكولاته فاخر بالفستق الحلبي"></div>
+        <div class="tx">
+          <h3>الصناديق الفاخرة</h3>
+          <p>تشكيلة منتقاة من الشوكولا المحشوّة، بتغليفٍ يليق بالإهداء.</p>
+          <a href="#order">اطلب الآن ‹</a>
+        </div>
+      </div>
+      <div class="card rv d2">
+        <div class="ph"><img src="assets/img/p11.jpg" alt="برج شوكولا فاخر بطبقات متدرجة"></div>
+        <div class="tx">
+          <h3>أبراج الشوكولا</h3>
+          <p>قطعٌ متدرّجة تتوّج طاولتك بحضورٍ فخم في المناسبات الكبرى.</p>
+          <a href="#order">اطلب الآن ‹</a>
+        </div>
+      </div>
+      <div class="card rv d3">
+        <div class="ph"><img src="assets/img/p04.jpg" alt="عرض صواني الشوكولا للمناسبات"></div>
+        <div class="tx">
+          <h3>صواني المناسبات</h3>
+          <p>صواني تُصمَّم لأعراسكم وحفلاتكم مع بطاقة تهنئة خاصة.</p>
+          <a href="#order">اطلب الآن ‹</a>
+        </div>
+      </div>
+      <div class="card rv d4">
+        <div class="ph"><img src="assets/img/p13.jpg" alt="سلة هدايا شوكولاته فاخرة بالورود"></div>
+        <div class="tx">
+          <h3>هدايا وتوزيعات</h3>
+          <p>سلال وباقات شوكولا منسّقة مع الورد، لهدايا لا تُنسى.</p>
+          <a href="#order">اطلب الآن ‹</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Signature -->
+<section id="signature">
+  <div class="wrap">
+    <div class="split">
+      <div class="im rv"><img src="assets/img/p05.jpg" alt="صينية شوكولاته فاخرة مزيّنة بالذهبي والكرز"></div>
+      <div>
+        <div class="kick rv">توقيعنا</div>
+        <h2 class="rv d1">صينية التوقيع الذهبية</h2>
+        <p class="rv d1">قطعة العرض الأبرز لدينا؛ حلقات متناسقة من الشوكولا المحشوّة تُتوَّج بلمساتٍ ذهبية وثمارٍ منتقاة، وتُختم بشعار الصناديق الفاخرة.</p>
+        <ul class="feat-list">
+          <li class="rv d2"><span><b>حشواتٌ متنوّعة</b> — فستق حلبي، كراميل، ولمسات مملّحة.</span></li>
+          <li class="rv d2"><span><b>تنسيق يدوي</b> — كل قطعة تُرتَّب بعنايةٍ وذوق.</span></li>
+          <li class="rv d3"><span><b>مقاسات مختلفة</b> — تناسب المجالس والمناسبات الكبيرة.</span></li>
+        </ul>
+        <a href="#order" class="btn btn-p rv d3">اطلب صينية التوقيع</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Occasions -->
+<section id="occasions">
+  <div class="occ-wrap">
+    <div class="sec-head rv">
+      <div class="kick">هدايا المناسبات</div>
+      <h2>لكل مناسبةٍ صندوقها</h2>
+      <p>نُنسّق لكم عروضًا كاملة تليق بأعراسكم وأعيادكم ولحظاتكم الخاصة.</p>
+    </div>
+    <div class="occ-grid">
+      <div class="occ rv d1"><img src="assets/img/p01.jpg" alt="عرض شوكولا للأعياد بأبراج على حوامل">
+        <div class="cap"><h3>الأعياد</h3><p>أبراج وحوامل تزيّن استقبالكم بأناقة.</p></div>
+      </div>
+      <div class="occ rv d2"><img src="assets/img/p14.jpg" alt="بوفيه شوكولا وتوزيعات للحفلات">
+        <div class="cap"><h3>الأعراس والحفلات</h3><p>بوفيهات وتنسيقات على مقاس مناسبتكم.</p></div>
+      </div>
+      <div class="occ rv d3"><img src="assets/img/p02.jpg" alt="صندوق هدية شوكولاته وردي بالورود">
+        <div class="cap"><h3>أعياد الميلاد</h3><p>صناديق راقية مع الورد ولمسة شخصية.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Story / About -->
+<section id="story">
+  <div class="about">
+    <div class="about-in">
+      <div class="im rv"><img src="assets/img/p08.jpg" alt="واجهة محل الصناديق الفاخرة LUXURY BOXES في الرياض"></div>
+      <div class="tx">
+        <div class="kick rv">قصتنا</div>
+        <h2 class="rv d1">من الرياض، <span class="lat">الصناديق الفاخرة</span></h2>
+        <p class="rv d1">في قلب الرياض، وُلدت «الصناديق الفاخرة» من شغفٍ بتحويل الشوكولا إلى تجربة إهداءٍ راقية. نختار موادنا بعناية، ونصمّم كل صندوقٍ وصينية بأيدٍ ماهرة لتحمل لمسةً لا تُشبه غيرها.</p>
+        <p class="rv d2">من الصندوق الصغير إلى بوفيه المناسبة الكبير، هدفنا واحد: أن تصل هديّتك وهي تحمل قدر اهتمامك. ولهذا نال متجرنا ثقة عملائه وتقييم <b style="color:#fff">٤٫٩★</b> على خرائط جوجل.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Order -->
+<section class="order" id="order">
+  <div class="wrap">
+    <div class="order-box rv">
+      <div class="order-side">
+        <span class="lat">ORDER NOW</span>
+        <h2>اطلب صندوقك</h2>
+        <p>عبّئ التفاصيل وسنكمل طلبك مباشرةً عبر واتساب خلال دقائق.</p>
+        <div class="oc"><i>☎</i><span>0550636339</span></div>
+        <div class="oc"><i>📍</i><span>الرياض — المملكة العربية السعودية</span></div>
+        <div class="oc"><i>★</i><span>٤٫٩ على خرائط جوجل</span></div>
+      </div>
+      <form id="orderForm">
+        <div class="fld">
+          <label for="name">الاسم</label>
+          <input type="text" id="name" placeholder="اكتب اسمك الكريم">
+        </div>
+        <div class="two">
+          <div class="fld">
+            <label for="type">نوع الطلب</label>
+            <select id="type">
+              <option>صندوق فاخر</option>
+              <option>برج شوكولا</option>
+              <option>هدية مناسبة</option>
+              <option>توزيعات</option>
+              <option>طلب خاص</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="occasion">المناسبة</label>
+            <input type="text" id="occasion" placeholder="زواج، عيد، تخرّج…">
+          </div>
+        </div>
+        <div class="fld">
+          <label for="qty">الكمية</label>
+          <input type="number" id="qty" min="1" placeholder="مثال: 2">
+        </div>
+        <div class="fld">
+          <label for="notes">ملاحظات</label>
+          <textarea id="notes" placeholder="أي تفاصيل إضافية تحب إضافتها"></textarea>
+        </div>
+        <button type="submit" class="btn btn-p">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+          إرسال الطلب عبر واتساب
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="brand">
+        <b>الصناديق الفاخرة</b>
+        <div class="lat">LUXURY BOXES CHOCOLATE</div>
+        <p>شوكولاته فاخرة وصناديق هدايا مصنوعة بعناية في الرياض — نُحوّل كل مناسبةٍ إلى لحظةٍ لا تُنسى.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <a href="#collections">المجموعات</a>
+        <a href="#signature">توقيعنا</a>
+        <a href="#occasions">المناسبات</a>
+        <a href="#story">قصتنا</a>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <a href="https://wa.me/966550636339">واتساب · 0550636339</a>
+        <a href="#order">اطلب صندوقك</a>
+        <a href="#top">الرياض، السعودية</a>
+      </div>
+    </div>
+    <div class="foot-bot">© الصناديق الفاخرة — LUXURY BOXES CHOCOLATE · جميع الحقوق محفوظة · الرياض</div>
+  </div>
+</footer>
+
+<!-- WhatsApp -->
+<a class="wa" href="https://wa.me/966550636339" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.599 5.309l-.999 3.648 3.9-.87zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script>
+(function(){
+  // Preloader
+  window.addEventListener('load',function(){
+    var pre=document.getElementById('pre');
+    pre.classList.add('hide');
+    setTimeout(function(){pre.style.display='none';},650);
+    revealAll();
+  });
+
+  // Header scroll state
+  var hd=document.getElementById('hd');
+  function onScroll(){ hd.classList.toggle('scrolled', window.scrollY>30); safetyNet(); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+
+  // Mobile menu
+  var burger=document.getElementById('burger'), menu=document.getElementById('menu'), scrim=document.getElementById('scrim');
+  function closeMenu(){menu.classList.remove('open');scrim.classList.remove('on');burger.classList.remove('on');document.body.style.overflow='';}
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open'); scrim.classList.toggle('on',open); burger.classList.toggle('on',open);
+    document.body.style.overflow=open?'hidden':'';
+  });
+  scrim.addEventListener('click',closeMenu);
+
+  // Reveal
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  function reveal(el){el.classList.add('in');}
+  function revealAll(){els.forEach(reveal);} // fallback safety
+  var io;
+  if('IntersectionObserver' in window){
+    io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){reveal(e.target); io.unobserve(e.target);} });
+    },{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else { revealAll(); }
+  // Safety net: reveal anything already in viewport
+  function safetyNet(){
+    var vh=window.innerHeight;
+    els.forEach(function(el){
+      if(el.classList.contains('in'))return;
+      var r=el.getBoundingClientRect();
+      if(r.top<vh*0.96 && r.bottom>0) reveal(el);
+    });
+  }
+  window.addEventListener('scroll',safetyNet,{passive:true});
+  window.addEventListener('resize',safetyNet);
+  setTimeout(safetyNet,400);
+
+  // Anchor nav → preventDefault, reveal target, offset scroll, close menu
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(ev){
+      var id=a.getAttribute('href');
+      if(id==='#'||id.length<2)return;
+      var t=document.querySelector(id);
+      if(!t)return;
+      ev.preventDefault();
+      closeMenu();
+      // reveal target & its rv descendants
+      if(t.classList.contains('rv'))reveal(t);
+      t.querySelectorAll('.rv').forEach(reveal);
+      var y=t.getBoundingClientRect().top+window.scrollY-68;
+      window.scrollTo({top:y,behavior:'smooth'});
+      setTimeout(safetyNet,500);
+    });
+  });
+
+  // Order form → WhatsApp
+  var form=document.getElementById('orderForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=(document.getElementById('name').value||'').trim();
+    var type=document.getElementById('type').value;
+    var occ=(document.getElementById('occasion').value||'').trim();
+    var qty=(document.getElementById('qty').value||'').trim();
+    var notes=(document.getElementById('notes').value||'').trim();
+    var lines=['مرحبًا الصناديق الفاخرة، أرغب في طلب:'];
+    if(name)lines.push('• الاسم: '+name);
+    lines.push('• نوع الطلب: '+type);
+    if(occ)lines.push('• المناسبة: '+occ);
+    if(qty)lines.push('• الكمية: '+qty);
+    if(notes)lines.push('• ملاحظات: '+notes);
+    var msg=encodeURIComponent(lines.join('\n'));
+    window.open('https://wa.me/966550636339?text='+msg,'_blank');
+  });
+
+  // reveal the order form region on load regardless
+  setTimeout(function(){ var o=document.getElementById('order'); if(o){o.querySelectorAll('.rv').forEach(reveal);} },300);
+})();
+</script>
+</body>
+</html>
